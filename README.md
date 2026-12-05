@@ -44,7 +44,7 @@ Marks and grades are listed in course order. **P** means Pass and **F** means Fa
 
 Both versions use the same message for the invalid mark:
 
-> Invalid mark for [Course Name]  for example Precalculus I. Enter a mark from 0 to 100.
+> Invalid mark for [Course Name],  for example, Precalculus I. Enter a mark from 0 to 100.
 
 ## Reflection
 
