@@ -26,7 +26,7 @@ A mark of 55% (D+) or higher passes a course. An overall Pass requires all three
 
 Marks and grades are listed in course order. **P** means Pass and **F** means Fail. Each output ends with the displayed average and overall verdict.
 
-| Test       | Marks       | Python output            | Website output           |
+| Test       | Marks       | Python output            | Website output           
 | ---------- | ----------- | ------------------------ |  
 | Normal     | 90, 89, 78  | A+ P, A+ P, B+ P; 85% P  | A+ P, A+ P, B+ P; 85% P  
 
